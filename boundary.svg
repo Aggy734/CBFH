@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="900" height="215">
+<rect width="900" height="215" rx="15" fill="#091c32"/>
+<g fill="none" stroke="#31506a"><path d="M300 26V189M600 26V189"/></g>
+<g fill="none" stroke="#58ded3" stroke-width="4"><path d="M44 142H110C161 142 139 54 190 54H256"/><circle cx="450" cy="99" r="42"/><circle cx="750" cy="99" r="28"/></g>
+<g fill="none" stroke="#ffbd70" stroke-width="2.5" stroke-dasharray="6 5"><circle cx="450" cy="99" r="65"/><circle cx="750" cy="99" r="49"/><circle cx="750" cy="99" r="70"/></g>
+<path d="M750 99L808 66M796 65L808 66L803 77" fill="none" stroke="#fff" stroke-width="3"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-size="18" fill="white"><text x="150" y="193">Planar wall profile</text><text x="450" y="193">Bounded radius</text><text x="750" y="193">Expanding shell</text></g>
+</svg>
